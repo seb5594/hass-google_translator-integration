@@ -200,7 +200,7 @@ class GoogleClient:
                         raise self._error_for(
                             response.status, payload, response.headers.get("Retry-After")
                         )
-            except asyncio.TimeoutError as err:
+            except TimeoutError as err:
                 raise GoogleConnectionError("Timed out while talking to Google") from err
             except aiohttp.ClientError as err:
                 raise GoogleConnectionError(f"Cannot reach Google: {err}") from err

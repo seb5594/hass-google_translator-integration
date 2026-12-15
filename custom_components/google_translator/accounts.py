@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 
-from .const import BACKEND_CLOUD, BACKEND_WEB
+from .const import BACKEND_WEB
 
 
 def account_unique_id(backend: str, api_key: str | None = None) -> str:

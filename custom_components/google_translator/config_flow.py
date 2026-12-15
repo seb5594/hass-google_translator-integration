@@ -192,7 +192,7 @@ class GoogleConfigFlow(ConfigFlow, domain=DOMAIN):
             return "rate_limited"
         except GoogleError:
             return "cannot_connect"
-        except Exception:  # noqa: BLE001 - the form must stay usable whatever happens
+        except Exception:  # the form must stay usable whatever happens
             _LOGGER.exception("Unexpected error while checking Google Translate")
             return "unknown"
         return None
